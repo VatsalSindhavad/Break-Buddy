@@ -3,3 +3,12 @@
 .result-banner span{font:9px var(--mono);letter-spacing:.8px;color:var(--lime)}
 .result-banner strong{font:600 12px var(--display)}
 .text-button:disabled{color:#778476;cursor:default}
+.welcome-card{display:flex;align-items:center;gap:13px;padding:14px 16px;margin-top:18px;border:1px solid #526641;border-radius:10px;background:linear-gradient(110deg,#283522,#1c241d);box-shadow:0 10px 30px #0002}
+.welcome-mark{flex:none;width:30px;height:30px;display:grid;place-items:center;border-radius:50%;background:#c2f36b1c;color:var(--lime);font-size:17px}
+.welcome-card .section-kicker{color:var(--lime)}
+.welcome-card p{margin:4px 0 0;color:#c0cabb;font-size:11px;line-height:1.5;max-width:680px}
+.welcome-card button{flex:none;margin-left:auto;border:1px solid #526044;border-radius:6px;background:#202a20;color:#dce5d5;padding:7px 10px;font:10px var(--mono);cursor:pointer}
+.welcome-card button:hover{border-color:var(--lime);color:var(--lime)}
+.welcome-card button span{padding-left:7px;color:#97a58d;font-size:14px}
+.primary-button:disabled{opacity:.55;cursor:default;transform:none}
+@media(max-width:560px){.welcome-card{align-items:flex-start;padding:12px;gap:10px}.welcome-card p{font-size:10px}.welcome-card button{padding:6px 8px}}

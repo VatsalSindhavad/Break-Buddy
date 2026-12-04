@@ -36,7 +36,7 @@ Next.js proxies `/api/*` requests to Python on port 8000.
 
 ## Try the demo
 
-Choose a 1, 3, or 5 minute break, start the timer, then click **Simulate next ball** to advance the sample feed. A four, six, or wicket produces a match pulse with the changed score. The chase stops at 20 overs or as soon as a result is decided; the final score and winner are shown. Reset replays Bangladesh 132/4 after 15.2 overs, chasing India's 180.
+Choose a 1, 3, or 5 minute break and start it to advance the sample feed automatically every five seconds. A four, six, or wicket produces a match pulse with the changed score. You can also advance one ball manually. The chase stops at 20 overs, when a result is decided, or when the break timer ends. Reset replays Bangladesh 132/4 after 15.2 overs, chasing India's 180. A first-visit intro explains the demo and can be dismissed.
 
 The Python service uses only the standard library. Its transparent match-pressure estimate uses the current required run rate, wickets, and balls remaining; it does not predict the next ball or guarantee a safe time to step away. The local ball feed is simulated, not an external AI model or live sports feed. In a connected version, a licensed live feed would drive the alerts automatically.
 
