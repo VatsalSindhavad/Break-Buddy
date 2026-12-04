@@ -1,0 +1,5 @@
+.model-disclaimer{font:9px var(--sans);color:#778476;margin-top:8px}
+.result-banner{display:flex;align-items:center;gap:14px;padding:12px 16px;margin:-3px 0 14px;border:1px solid #73894e;background:#293723;border-radius:8px}
+.result-banner span{font:9px var(--mono);letter-spacing:.8px;color:var(--lime)}
+.result-banner strong{font:600 12px var(--display)}
+.text-button:disabled{color:#778476;cursor:default}
