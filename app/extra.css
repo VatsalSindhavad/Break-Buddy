@@ -11,4 +11,6 @@
 .welcome-card button:hover{border-color:var(--lime);color:var(--lime)}
 .welcome-card button span{padding-left:7px;color:#97a58d;font-size:14px}
 .primary-button:disabled{opacity:.55;cursor:default;transform:none}
+.alert-scope-note{margin:11px 2px 0;color:#8f9b8d;font-size:9px;line-height:1.5}
+.alert-scope-note b{color:#b9c5b3;font-weight:600}
 @media(max-width:560px){.welcome-card{align-items:flex-start;padding:12px;gap:10px}.welcome-card p{font-size:10px}.welcome-card button{padding:6px 8px}}
